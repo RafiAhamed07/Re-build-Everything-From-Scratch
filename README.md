@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository is a step-by-step reimplementation of introductory deep learning exercises (reminiscent of Stanford CS231n): training a linear softmax classifier and a two-layer fully-connected neural network from scratch using NumPy. The intent is pedagogical: implement forward/backward passes, train with SGD (and momentum), inspect gradients, and visualize learned weights and loss curves.
+This repository is a step-by-step reimplementation of introductory deep learning exercises ([reminiscent of Stanford CS231n](https://cs231n.github.io/)): training a linear softmax classifier and a two-layer fully-connected neural network from scratch using NumPy. The intent is pedagogical: implement forward/backward passes, train with SGD (and momentum), inspect gradients, and visualize learned weights and loss curves.
 
 ---
 
